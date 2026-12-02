@@ -1,0 +1,15 @@
+title: BeatEmAll Wiki
+description: Wiki oficial de BeatEmAll, beat-em-up de parodia política.
+url: "https://cccorona.github.io"
+baseurl: "/beatemall-wiki"
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+twitter:
+  card: summary_large_image
+header_pages:
+  - personajes.md
+  - enemigos.md
+  - mecanicas.md
+  - creditos.md
