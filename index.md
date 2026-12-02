@@ -11,7 +11,7 @@ BeatEmAll es un beat-em-up 2.5D (carril lateral) en Unity 6. Es parodia polític
 
 - [Personajes](personajes.html)
 - [Enemigos](enemigos.html)
-- [Mecánicas](mecanicas.html)
-- [Créditos](creditos.html)
 
-Obra de ficción satírica. No está afiliada a partidos, gobiernos ni personas reales.
+---
+
+*Obra de ficción y parodia política. Si encuentras cualquier parecido con la vida real... nosotros tenemos otros datos.*

@@ -1,12 +1,32 @@
 ---
 layout: page
 title: Enemigos
-description: Enemigos de BeatEmAll, incluido el cascarón (Enemy_Shell).
+description: Enemigos de BeatEmAll, con el Militante Descargable y Evaristo Buenrostro.
 image: /assets/og/home.png
 ---
 
+<div class="card" markdown="1">
+
+<div class="card-body" markdown="1">
+
+## Militante Descargable
+
+Clase de enemigo. Se consigue gratis en cualquier mitin. Viene con credencial, playera y cero opinión propia. Se activa con el primer aplauso.
+
+### Evaristo Buenrostro
+
+Evaristo Buenrostro lleva «18 años» de militancia activa desde 1994. Su credencial está tan amarilla que el INAH ya preguntó si puede exhibirla como patrimonio. Leyenda de la Sección 247: se rumora que huele a torta de jamón con Boing de mango y tiene el récord estatal de resolver «inconsistencias en la casilla» a catorrazo limpio. Nadie sabe quién le firmó el plástico, pero todos en la colonia saben una cosa: cuando Evaristo se faja la polo roja, mejor te vas. No discute. Cuenta los votos. A golpes. Y si pierde, dice que el conteo fue «técnico».
+
+</div>
+</div>
+
+<div class="card" markdown="1">
+
+<div class="card-body" markdown="1">
+
 ## Enemy_Shell (cascarón)
 
-Enemigo base en desarrollo. Su prefab usa un componente de animación por sprites con claves fijas y un contrato de visuales obligatorio: si falta una referencia requerida, el enemigo se desactiva y avisa en consola en lugar de buscar componentes en tiempo de ejecución.
+Entrada técnica. Enemigo base en desarrollo: usa animaciones por sprites con claves fijas y, si le falta una referencia obligatoria, se desactiva y avisa en consola en lugar de buscar componentes en tiempo de ejecución.
 
-Estado: en desarrollo.
+</div>
+</div>

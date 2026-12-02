@@ -4,7 +4,7 @@ Sitio de la wiki de BeatEmAll, publicado con GitHub Pages (Jekyll, tema `minima`
 
 ## Cómo actualizar
 
-1. Edita la página correspondiente (`personajes.md`, `enemigos.md`, `mecanicas.md`, `creditos.md`).
+1. Edita la página correspondiente (`personajes.md`, `enemigos.md`). Las imágenes van en `assets/img/`.
 2. Conserva en el front matter `title`, `description` e `image`.
 3. Haz `git add`, `git commit` y `git push`. Pages reconstruye en un minuto.
 
