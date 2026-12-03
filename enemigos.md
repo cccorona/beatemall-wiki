@@ -20,14 +20,3 @@ Evaristo Buenrostro lleva «18 años» de militancia activa desde 1994. Su crede
 
 </div>
 </div>
-
-<div class="card" markdown="1">
-
-<div class="card-body" markdown="1">
-
-## Enemy_Shell (cascarón)
-
-Entrada técnica. Enemigo base en desarrollo: usa animaciones por sprites con claves fijas y, si le falta una referencia obligatoria, se desactiva y avisa en consola en lugar de buscar componentes en tiempo de ejecución.
-
-</div>
-</div>
