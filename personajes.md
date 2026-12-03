@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Personajes
-description: Personajes de BeatEmAll, con la Dra. Bastonazo y Priista.
+description: Personajes de BeatEmAll, con la Dra. Bastonazo.
 image: /assets/og/home.png
 ---
 
