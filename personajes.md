@@ -42,16 +42,3 @@ Fría, calculadora y con una sonrisa ensayada que nunca llega a los ojos. No pie
 
 </div>
 </div>
-
-<div class="card" markdown="1">
-
-<img class="card-img" src="{{ '/assets/img/priista.png' | relative_url }}" alt="Priista (PRI)">
-
-<div class="card-body" markdown="1">
-
-## Priista (PRI)
-
-Personaje base del juego, con animaciones de idle, caminar y recibir golpe.
-
-</div>
-</div>
